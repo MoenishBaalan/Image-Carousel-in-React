@@ -1,4 +1,4 @@
-<img width="1001" height="509" alt="image" src="https://github.com/user-attachments/assets/24f30b08-f515-402d-baef-63bd59a81964" /># Image-Carousel-in-React
+# Image-Carousel-in-React
 
 ## AIM
 To create a Image Carousel using React 
